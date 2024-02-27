@@ -1,1 +1,1 @@
-GitHub Repository for CS401 Project 1, including Wiki documentation.
+GitHub Repository for Nick Schmidt's CS401 Project 1, including Wiki documentation.
