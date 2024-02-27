@@ -1,1 +1,1 @@
-Welcome to the Project-1---CS401 wiki!
+GitHub Repository for CS401 Project 1, including Wiki documentation.
