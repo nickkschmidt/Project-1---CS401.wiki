@@ -1,3 +1,3 @@
 JavaDoc HTML:
 
-https://docs.google.com/document/d/1mMJysvE32OUM25-KpHlhfRs6YlqJuWbIH3A3KznwDaY/edit?usp=sharing
+https://drive.google.com/drive/folders/1zVBg0m9mzSh9vkMJRikwTFx_NH52JL2s?usp=drive_link
